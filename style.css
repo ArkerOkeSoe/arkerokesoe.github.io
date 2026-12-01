@@ -58,7 +58,6 @@ a:hover { text-decoration-thickness: 2px; }
 .note, time { font-size: .875rem; line-height: 1.25rem; }
 .note, .detail { margin-top: .25rem; }
 .note a { white-space: nowrap; }
-.awards > li + li { margin-top: .5rem; }
 .talks > li + li { margin-top: 1rem; }
 .dated {
   display: flex;
@@ -121,7 +120,6 @@ time { white-space: nowrap; font-variant-numeric: tabular-nums; }
     transform: none;
   }
   .talks .dated, .talks time { display: block; }
-  .awards .dated { display: grid; grid-template-columns: 1fr auto; }
 }
 @media print {
   .paper { padding: 0; }
